@@ -98,7 +98,7 @@ a:hover { text-decoration: underline; text-decoration-color: var(--maroon); }
   margin-bottom: 18px;
 }
 .header-meta {
-  font-size: 1.02rem;
+  font-size: clamp(1.1rem, 2.6vw, 1.3rem);
   color: var(--ink);
   margin-bottom: 34px;
   font-variant-numeric: oldstyle-nums;
