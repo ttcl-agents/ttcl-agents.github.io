@@ -246,7 +246,27 @@ code {
   line-height: 1.3; margin-bottom: 3px;
 }
 .person p { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.45; }
-.person .talk-title { margin-top: 8px; color: var(--ink); font-style: italic; }
+#speakers .person { width: 210px; }
+#speakers .person > h4 + p { min-height: 3em; }
+.person .talk-title {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  color: var(--maroon);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.talk-title::before {
+  content: "Invited talk";
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink-soft);
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
 .tbc {
   font-size: 0.6rem; font-weight: 400; letter-spacing: 0.08em;
   color: var(--ink-faint); background: none; border: 1px solid #bdbdbd;
